@@ -1,4 +1,4 @@
-# 🐍 Retail Sales Analysis Using Python
+# Retail Sales Analysis Using Python
 
 ## Overview
 
