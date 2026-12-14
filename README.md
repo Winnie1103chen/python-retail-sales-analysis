@@ -118,5 +118,3 @@ Sample-Superstore.csv Dataset (public sample dataset)
 
 ---
 
-## Repository Structure
-
